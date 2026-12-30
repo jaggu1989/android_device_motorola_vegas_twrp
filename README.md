@@ -93,3 +93,4 @@ Do not flash older-ARB images. Do not touch `super`, `userdata`, `preloader`, `l
 - [@koaaN](https://github.com/koaaN) (SPL sync script)
 - [@perilouspike](https://github.com/perilouspike) (base tree)
 - TeamWin Recovery Project
+- Claude for correcting and guiding .
