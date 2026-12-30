@@ -9,7 +9,7 @@ This fork is based on the `Vegas` branch work from [crabcakes97/moto_G_Play_2026
 | | |
 | ---: | :--- |
 | Codename | `vegas` |
-| Model | Moto G Power 2025 (XT2515-1) |
+| Model | Moto G Power 2025 (XT2515-1,XT2515V) |
 | SoC | MediaTek MT6835 |
 | GPU | Mali-G57 MC2 |
 | Display | 1080 x 2388 |
